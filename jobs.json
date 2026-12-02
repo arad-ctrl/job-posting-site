@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-11-30T21:55:45.343Z",
-  "count": 17,
+  "fetchedAt": "2026-12-02T06:29:32.860Z",
+  "count": 16,
   "jobs": [
     {
       "id": "cac6e779-ce6a-4714-ad23-4ec0f10ab7cc",
@@ -121,30 +121,6 @@
       "compensationTierSummary": "$174K – $224K • Offers Equity",
       "shouldDisplayCompensationOnJobBoard": true,
       "updatedAt": "2026-11-30T19:43:32.721Z"
-    },
-    {
-      "id": "40aec012-835e-4ce8-bbe1-30a8efadd457",
-      "title": "Lead Technical Program Manager",
-      "jobId": "604cf9b3-36f2-49bb-94da-754789eaba0a",
-      "status": "Published",
-      "departmentName": "Engineering",
-      "teamName": "Technical Program Management",
-      "locationName": "United States",
-      "locationExternalName": null,
-      "workplaceType": "Remote",
-      "employmentType": "FullTime",
-      "isListed": false,
-      "publishedDate": "2026-10-07",
-      "applicationDeadline": null,
-      "externalLink": "https://jobs.ashbyhq.com/dave/40aec012-835e-4ce8-bbe1-30a8efadd457",
-      "applyLink": "https://jobs.ashbyhq.com/dave/40aec012-835e-4ce8-bbe1-30a8efadd457",
-      "locationIds": {
-        "primaryLocationId": "982339d6-f47b-41c6-b338-21445b31c907",
-        "secondaryLocationIds": []
-      },
-      "compensationTierSummary": "$174K – $230K • Offers Equity",
-      "shouldDisplayCompensationOnJobBoard": true,
-      "updatedAt": "2026-10-26T22:11:29.647Z"
     },
     {
       "id": "32f7b706-cd4f-447e-95f5-ab9a2098d083",
@@ -277,7 +253,7 @@
       "locationExternalName": null,
       "workplaceType": "Remote",
       "employmentType": "FullTime",
-      "isListed": true,
+      "isListed": false,
       "publishedDate": "2026-11-23",
       "applicationDeadline": null,
       "externalLink": "https://jobs.ashbyhq.com/dave/ed4f702f-db09-4c03-a379-59cdc765a198",
@@ -288,7 +264,7 @@
       },
       "compensationTierSummary": "$208K – $269K • Offers Equity",
       "shouldDisplayCompensationOnJobBoard": false,
-      "updatedAt": "2026-11-24T16:11:52.796Z"
+      "updatedAt": "2026-11-30T23:30:33.047Z"
     },
     {
       "id": "53589f14-86f2-4c8e-b064-0b2aa5854fec",
@@ -349,7 +325,7 @@
       "locationExternalName": null,
       "workplaceType": "Remote",
       "employmentType": "FullTime",
-      "isListed": true,
+      "isListed": false,
       "publishedDate": "2026-11-19",
       "applicationDeadline": null,
       "externalLink": "https://jobs.ashbyhq.com/dave/23c59358-e8c2-423c-a90c-ada119650dcc",
@@ -360,7 +336,7 @@
       },
       "compensationTierSummary": "$208K – $289K • Offers Equity",
       "shouldDisplayCompensationOnJobBoard": true,
-      "updatedAt": "2026-11-19T00:04:54.643Z"
+      "updatedAt": "2026-12-01T22:38:20.799Z"
     },
     {
       "id": "b68f96aa-b7bc-4bbc-9b29-4fd87cca84a2",
