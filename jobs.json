@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-02T06:29:32.860Z",
-  "count": 16,
+  "fetchedAt": "2026-12-03T10:56:50.782Z",
+  "count": 15,
   "jobs": [
     {
       "id": "cac6e779-ce6a-4714-ad23-4ec0f10ab7cc",
@@ -121,30 +121,6 @@
       "compensationTierSummary": "$174K – $224K • Offers Equity",
       "shouldDisplayCompensationOnJobBoard": true,
       "updatedAt": "2026-11-30T19:43:32.721Z"
-    },
-    {
-      "id": "32f7b706-cd4f-447e-95f5-ab9a2098d083",
-      "title": "Organic Growth & Discovery Lead (SEO/AEO)",
-      "jobId": "0f530037-3672-450c-9114-f0975e89e85d",
-      "status": "Published",
-      "departmentName": "Marketing",
-      "teamName": "Growth Marketing",
-      "locationName": "United States",
-      "locationExternalName": null,
-      "workplaceType": "Remote",
-      "employmentType": "FullTime",
-      "isListed": false,
-      "publishedDate": "2026-10-08",
-      "applicationDeadline": null,
-      "externalLink": "https://jobs.ashbyhq.com/dave/32f7b706-cd4f-447e-95f5-ab9a2098d083",
-      "applyLink": "https://jobs.ashbyhq.com/dave/32f7b706-cd4f-447e-95f5-ab9a2098d083",
-      "locationIds": {
-        "primaryLocationId": "982339d6-f47b-41c6-b338-21445b31c907",
-        "secondaryLocationIds": []
-      },
-      "compensationTierSummary": "$158K – $204K • Offers Equity",
-      "shouldDisplayCompensationOnJobBoard": true,
-      "updatedAt": "2026-11-17T03:42:17.824Z"
     },
     {
       "id": "500730ef-6354-457d-969a-0e2375129edf",
