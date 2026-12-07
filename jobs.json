@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-06T17:37:59.015Z",
-  "count": 15,
+  "fetchedAt": "2026-12-07T22:27:06.217Z",
+  "count": 19,
   "jobs": [
     {
       "id": "cac6e779-ce6a-4714-ad23-4ec0f10ab7cc",
@@ -85,7 +85,7 @@
       "locationExternalName": null,
       "workplaceType": "Remote",
       "employmentType": "FullTime",
-      "isListed": false,
+      "isListed": true,
       "publishedDate": "2026-10-26",
       "applicationDeadline": null,
       "externalLink": "https://jobs.ashbyhq.com/dave/4e424e0d-1bed-4d9c-8c22-f9d823afab6d",
@@ -96,7 +96,7 @@
       },
       "compensationTierSummary": "$174K – $224K • Offers Equity",
       "shouldDisplayCompensationOnJobBoard": false,
-      "updatedAt": "2026-10-26T19:55:17.025Z"
+      "updatedAt": "2026-12-07T18:06:38.957Z"
     },
     {
       "id": "c85a73ba-ed1c-4def-9aed-161ba7779c6b",
@@ -109,7 +109,7 @@
       "locationExternalName": null,
       "workplaceType": "Remote",
       "employmentType": "FullTime",
-      "isListed": false,
+      "isListed": true,
       "publishedDate": "2026-10-14",
       "applicationDeadline": null,
       "externalLink": "https://jobs.ashbyhq.com/dave/c85a73ba-ed1c-4def-9aed-161ba7779c6b",
@@ -120,7 +120,31 @@
       },
       "compensationTierSummary": "$174K – $224K • Offers Equity",
       "shouldDisplayCompensationOnJobBoard": true,
-      "updatedAt": "2026-11-30T19:43:32.721Z"
+      "updatedAt": "2026-12-07T18:11:00.071Z"
+    },
+    {
+      "id": "aeb65600-ae24-4b46-ac97-9585595dbfa1",
+      "title": "People Operations Manager",
+      "jobId": "dfdf83f4-8561-4423-9868-8d8d0dfc8716",
+      "status": "Published",
+      "departmentName": "People",
+      "teamName": "People Operations",
+      "locationName": "United States",
+      "locationExternalName": null,
+      "workplaceType": "Remote",
+      "employmentType": "FullTime",
+      "isListed": true,
+      "publishedDate": "2026-12-07",
+      "applicationDeadline": "2026-12-14T17:00:00.000Z",
+      "externalLink": "https://jobs.ashbyhq.com/dave/aeb65600-ae24-4b46-ac97-9585595dbfa1",
+      "applyLink": "https://jobs.ashbyhq.com/dave/aeb65600-ae24-4b46-ac97-9585595dbfa1",
+      "locationIds": {
+        "primaryLocationId": "982339d6-f47b-41c6-b338-21445b31c907",
+        "secondaryLocationIds": []
+      },
+      "compensationTierSummary": "$104K – $130K • Offers Equity",
+      "shouldDisplayCompensationOnJobBoard": true,
+      "updatedAt": "2026-12-07T21:00:20.624Z"
     },
     {
       "id": "500730ef-6354-457d-969a-0e2375129edf",
@@ -171,6 +195,30 @@
       "updatedAt": "2026-11-19T16:56:01.749Z"
     },
     {
+      "id": "a32abb6b-b928-46e5-9eaf-9f5503aca22c",
+      "title": "Senior Data Analyst",
+      "jobId": "b94a95b0-3850-47be-b34f-bec294a1265f",
+      "status": "Published",
+      "departmentName": "Data & AI",
+      "teamName": "Data Analytics",
+      "locationName": "United States",
+      "locationExternalName": null,
+      "workplaceType": "Remote",
+      "employmentType": "FullTime",
+      "isListed": true,
+      "publishedDate": "2026-09-29",
+      "applicationDeadline": null,
+      "externalLink": "https://jobs.ashbyhq.com/dave/a32abb6b-b928-46e5-9eaf-9f5503aca22c",
+      "applyLink": "https://jobs.ashbyhq.com/dave/a32abb6b-b928-46e5-9eaf-9f5503aca22c",
+      "locationIds": {
+        "primaryLocationId": "982339d6-f47b-41c6-b338-21445b31c907",
+        "secondaryLocationIds": []
+      },
+      "compensationTierSummary": "$150K – $187K • Offers Commission",
+      "shouldDisplayCompensationOnJobBoard": false,
+      "updatedAt": "2026-12-07T14:35:19.694Z"
+    },
+    {
       "id": "2515bd11-7137-4cc1-9bcc-e10e5e69b0d6",
       "title": "Senior Data Analyst",
       "jobId": "b94a95b0-3850-47be-b34f-bec294a1265f",
@@ -219,6 +267,30 @@
       "updatedAt": "2026-09-22T18:35:03.401Z"
     },
     {
+      "id": "dad18eae-0da9-4767-9656-e94de7f30a9c",
+      "title": "Senior Machine Learning Scientist",
+      "jobId": "7e34332f-d20b-4392-aa20-f1ea29e5485a",
+      "status": "Published",
+      "departmentName": "Data & AI",
+      "teamName": "Machine Learning Science",
+      "locationName": "United States",
+      "locationExternalName": null,
+      "workplaceType": "Remote",
+      "employmentType": "FullTime",
+      "isListed": true,
+      "publishedDate": "2026-09-21",
+      "applicationDeadline": null,
+      "externalLink": "https://jobs.ashbyhq.com/dave/dad18eae-0da9-4767-9656-e94de7f30a9c",
+      "applyLink": "https://jobs.ashbyhq.com/dave/dad18eae-0da9-4767-9656-e94de7f30a9c",
+      "locationIds": {
+        "primaryLocationId": "982339d6-f47b-41c6-b338-21445b31c907",
+        "secondaryLocationIds": []
+      },
+      "compensationTierSummary": "$150K – $187K • Offers Equity",
+      "shouldDisplayCompensationOnJobBoard": false,
+      "updatedAt": "2026-12-07T14:35:57.823Z"
+    },
+    {
       "id": "ed4f702f-db09-4c03-a379-59cdc765a198",
       "title": "Senior Manager, Data Engineering",
       "jobId": "0d60a795-5386-4763-b5d8-6d4ee5b60187",
@@ -265,6 +337,30 @@
       "compensationTierSummary": "$150K – $200K • Offers Equity",
       "shouldDisplayCompensationOnJobBoard": true,
       "updatedAt": "2026-11-06T00:50:04.426Z"
+    },
+    {
+      "id": "857794a6-81c9-42eb-bd68-6c2bae88d45d",
+      "title": "Senior Software Engineer, Fullstack ",
+      "jobId": "96d091f6-84e5-4825-82ae-88d538641cc5",
+      "status": "Published",
+      "departmentName": "Engineering",
+      "teamName": "Software Engineering",
+      "locationName": "United States",
+      "locationExternalName": null,
+      "workplaceType": "Remote",
+      "employmentType": "FullTime",
+      "isListed": true,
+      "publishedDate": "2026-12-01",
+      "applicationDeadline": null,
+      "externalLink": "https://jobs.ashbyhq.com/dave/857794a6-81c9-42eb-bd68-6c2bae88d45d",
+      "applyLink": "https://jobs.ashbyhq.com/dave/857794a6-81c9-42eb-bd68-6c2bae88d45d",
+      "locationIds": {
+        "primaryLocationId": "982339d6-f47b-41c6-b338-21445b31c907",
+        "secondaryLocationIds": []
+      },
+      "compensationTierSummary": "$150K – $224K • Offers Equity",
+      "shouldDisplayCompensationOnJobBoard": false,
+      "updatedAt": "2026-12-07T14:37:57.250Z"
     },
     {
       "id": "23b08e56-0cfa-4264-94b8-2bf99bd59193",
