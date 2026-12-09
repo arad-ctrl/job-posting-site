@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-08T21:06:46.522Z",
-  "count": 19,
+  "fetchedAt": "2026-12-09T23:51:41.896Z",
+  "count": 18,
   "jobs": [
     {
       "id": "cac6e779-ce6a-4714-ad23-4ec0f10ab7cc",
@@ -157,7 +157,7 @@
       "locationExternalName": null,
       "workplaceType": "Remote",
       "employmentType": "FullTime",
-      "isListed": true,
+      "isListed": false,
       "publishedDate": "2026-11-02",
       "applicationDeadline": null,
       "externalLink": "https://jobs.ashbyhq.com/dave/500730ef-6354-457d-969a-0e2375129edf",
@@ -168,31 +168,7 @@
       },
       "compensationTierSummary": "$245K – $282K • Offers Equity",
       "shouldDisplayCompensationOnJobBoard": true,
-      "updatedAt": "2026-11-12T22:22:08.544Z"
-    },
-    {
-      "id": "7db4771a-205d-4e41-b715-f82c3d442018",
-      "title": "Recruiter",
-      "jobId": "aab74927-f91d-486b-9bcd-9c4fca60b7e1",
-      "status": "Published",
-      "departmentName": "People",
-      "teamName": "Talent Acquisition",
-      "locationName": "United States",
-      "locationExternalName": null,
-      "workplaceType": "Remote",
-      "employmentType": "FullTime",
-      "isListed": true,
-      "publishedDate": "2026-11-19",
-      "applicationDeadline": null,
-      "externalLink": "https://jobs.ashbyhq.com/dave/7db4771a-205d-4e41-b715-f82c3d442018",
-      "applyLink": "https://jobs.ashbyhq.com/dave/7db4771a-205d-4e41-b715-f82c3d442018",
-      "locationIds": {
-        "primaryLocationId": "982339d6-f47b-41c6-b338-21445b31c907",
-        "secondaryLocationIds": []
-      },
-      "compensationTierSummary": "$120K – $140K • Offers Equity",
-      "shouldDisplayCompensationOnJobBoard": true,
-      "updatedAt": "2026-12-08T19:41:20.761Z"
+      "updatedAt": "2026-12-09T20:22:53.464Z"
     },
     {
       "id": "a32abb6b-b928-46e5-9eaf-9f5503aca22c",
