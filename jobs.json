@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-09T23:51:41.896Z",
+  "fetchedAt": "2026-12-11T02:17:25.881Z",
   "count": 18,
   "jobs": [
     {
@@ -13,7 +13,7 @@
       "locationExternalName": null,
       "workplaceType": "Remote",
       "employmentType": "FullTime",
-      "isListed": true,
+      "isListed": false,
       "publishedDate": "2026-11-02",
       "applicationDeadline": null,
       "externalLink": "https://jobs.ashbyhq.com/dave/cac6e779-ce6a-4714-ad23-4ec0f10ab7cc",
@@ -22,9 +22,9 @@
         "primaryLocationId": "982339d6-f47b-41c6-b338-21445b31c907",
         "secondaryLocationIds": []
       },
-      "compensationTierSummary": "$254K – $282K �� Offers Equity",
+      "compensationTierSummary": "$254K – $282K ��� Offers Equity",
       "shouldDisplayCompensationOnJobBoard": true,
-      "updatedAt": "2026-11-12T22:21:52.202Z"
+      "updatedAt": "2026-12-10T21:10:07.058Z"
     },
     {
       "id": "d7f563b8-f02e-4081-9676-8aff0c10367b",
@@ -301,7 +301,7 @@
       "locationExternalName": null,
       "workplaceType": "Remote",
       "employmentType": "FullTime",
-      "isListed": true,
+      "isListed": false,
       "publishedDate": "2026-10-05",
       "applicationDeadline": null,
       "externalLink": "https://jobs.ashbyhq.com/dave/53589f14-86f2-4c8e-b064-0b2aa5854fec",
@@ -312,7 +312,7 @@
       },
       "compensationTierSummary": "$150K – $200K • Offers Equity",
       "shouldDisplayCompensationOnJobBoard": true,
-      "updatedAt": "2026-11-06T00:50:04.426Z"
+      "updatedAt": "2026-12-10T16:12:28.351Z"
     },
     {
       "id": "857794a6-81c9-42eb-bd68-6c2bae88d45d",
