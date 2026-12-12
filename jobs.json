@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-11T02:17:25.881Z",
+  "fetchedAt": "2026-12-12T02:06:04.528Z",
   "count": 18,
   "jobs": [
     {
@@ -85,7 +85,7 @@
       "locationExternalName": null,
       "workplaceType": "Remote",
       "employmentType": "FullTime",
-      "isListed": true,
+      "isListed": false,
       "publishedDate": "2026-10-26",
       "applicationDeadline": null,
       "externalLink": "https://jobs.ashbyhq.com/dave/4e424e0d-1bed-4d9c-8c22-f9d823afab6d",
@@ -96,7 +96,7 @@
       },
       "compensationTierSummary": "$174K – $224K • Offers Equity",
       "shouldDisplayCompensationOnJobBoard": false,
-      "updatedAt": "2026-12-07T18:06:38.957Z"
+      "updatedAt": "2026-12-11T18:48:00.020Z"
     },
     {
       "id": "c85a73ba-ed1c-4def-9aed-161ba7779c6b",
