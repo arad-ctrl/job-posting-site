@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-16T19:15:29.528Z",
-  "count": 15,
+  "fetchedAt": "2026-12-17T15:35:29.207Z",
+  "count": 14,
   "jobs": [
     {
       "id": "cac6e779-ce6a-4714-ad23-4ec0f10ab7cc",
@@ -49,30 +49,6 @@
       "compensationTierSummary": "$239K – $309K • Offers Equity • Offers Bonus",
       "shouldDisplayCompensationOnJobBoard": true,
       "updatedAt": "2026-11-18T15:32:39.542Z"
-    },
-    {
-      "id": "4e424e0d-1bed-4d9c-8c22-f9d823afab6d",
-      "title": "Lead Data Engineer",
-      "jobId": "49d5625b-ce26-4735-95a5-61ce9e14482f",
-      "status": "Published",
-      "departmentName": "Data & AI",
-      "teamName": "Data Engineering",
-      "locationName": "United States",
-      "locationExternalName": null,
-      "workplaceType": "Remote",
-      "employmentType": "FullTime",
-      "isListed": false,
-      "publishedDate": "2026-10-26",
-      "applicationDeadline": null,
-      "externalLink": "https://jobs.ashbyhq.com/dave/4e424e0d-1bed-4d9c-8c22-f9d823afab6d",
-      "applyLink": "https://jobs.ashbyhq.com/dave/4e424e0d-1bed-4d9c-8c22-f9d823afab6d",
-      "locationIds": {
-        "primaryLocationId": "982339d6-f47b-41c6-b338-21445b31c907",
-        "secondaryLocationIds": []
-      },
-      "compensationTierSummary": "$174K – $224K • Offers Equity",
-      "shouldDisplayCompensationOnJobBoard": false,
-      "updatedAt": "2026-12-11T18:48:00.020Z"
     },
     {
       "id": "c85a73ba-ed1c-4def-9aed-161ba7779c6b",
