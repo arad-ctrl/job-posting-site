@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-17T15:35:29.207Z",
-  "count": 14,
+  "fetchedAt": "2026-12-18T15:34:34.587Z",
+  "count": 13,
   "jobs": [
     {
       "id": "cac6e779-ce6a-4714-ad23-4ec0f10ab7cc",
@@ -72,7 +72,7 @@
       },
       "compensationTierSummary": "$174K – $224K • Offers Equity",
       "shouldDisplayCompensationOnJobBoard": true,
-      "updatedAt": "2026-12-07T18:11:00.071Z"
+      "updatedAt": "2026-12-17T22:56:51.608Z"
     },
     {
       "id": "500730ef-6354-457d-969a-0e2375129edf",
@@ -118,33 +118,9 @@
         "primaryLocationId": "982339d6-f47b-41c6-b338-21445b31c907",
         "secondaryLocationIds": []
       },
-      "compensationTierSummary": "$150K – $187K • Offers Commission",
-      "shouldDisplayCompensationOnJobBoard": false,
-      "updatedAt": "2026-12-07T14:35:19.694Z"
-    },
-    {
-      "id": "2515bd11-7137-4cc1-9bcc-e10e5e69b0d6",
-      "title": "Senior Data Analyst",
-      "jobId": "b94a95b0-3850-47be-b34f-bec294a1265f",
-      "status": "Published",
-      "departmentName": "Data & AI",
-      "teamName": "Data Analytics",
-      "locationName": "United States",
-      "locationExternalName": null,
-      "workplaceType": "Remote",
-      "employmentType": "FullTime",
-      "isListed": false,
-      "publishedDate": "2026-10-29",
-      "applicationDeadline": null,
-      "externalLink": "https://jobs.ashbyhq.com/dave/2515bd11-7137-4cc1-9bcc-e10e5e69b0d6",
-      "applyLink": "https://jobs.ashbyhq.com/dave/2515bd11-7137-4cc1-9bcc-e10e5e69b0d6",
-      "locationIds": {
-        "primaryLocationId": "982339d6-f47b-41c6-b338-21445b31c907",
-        "secondaryLocationIds": []
-      },
       "compensationTierSummary": "$150K – $187K • Offers Equity",
-      "shouldDisplayCompensationOnJobBoard": false,
-      "updatedAt": "2026-10-29T20:35:43.095Z"
+      "shouldDisplayCompensationOnJobBoard": true,
+      "updatedAt": "2026-12-07T14:35:19.694Z"
     },
     {
       "id": "dad18eae-0da9-4767-9656-e94de7f30a9c",
